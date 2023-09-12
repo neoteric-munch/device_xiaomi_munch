@@ -4,6 +4,8 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+import os
+
 from extract_utils.main import (
     ExtractUtils,
     ExtractUtilsModule,
@@ -76,14 +78,25 @@ def lib_fixup_vendor_suffix(lib: str, partition: str, *args, **kwargs):
     return f'{lib}_{partition}' if partition == 'vendor' else None
 
 
+def vendor_suffixed_libs() -> tuple:
+    proprietary_files = os.path.join(
+        os.path.dirname(os.path.realpath(__file__)), 'proprietary-files.txt'
+    )
+    libs = set()
+    with open(proprietary_files) as f:
+        for line in f:
+            line = line.strip()
+            if 'MODULE_SUFFIX=_vendor' not in line:
+                continue
+            path = line.lstrip('-').split(';')[0].split(':')[0].split('|')[0]
+            if path.endswith('.so'):
+                libs.add(os.path.basename(path)[: -len('.so')])
+    return tuple(sorted(libs))
+
+
 lib_fixups: lib_fixups_user_type = {
     **lib_fixups,
-    (
-        'com.qualcomm.qti.dpm.api@1.0',
-        'libmmosal',
-        'vendor.qti.hardware.wifidisplaysession@1.0',
-        'vendor.qti.imsrtpservice@3.0',
-    ): lib_fixup_vendor_suffix,
+    vendor_suffixed_libs(): lib_fixup_vendor_suffix,
     (
         'libC2D2',
         'libOpenCL',
