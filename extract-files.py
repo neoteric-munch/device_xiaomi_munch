@@ -87,11 +87,11 @@ lib_fixups: lib_fixups_user_type = {
     (
         'libC2D2',
         'libOpenCL',
+        'libqti-perfd-client',
     ): lib_fixup_remove,
 }
 
 namespace_imports = [
-    'hardware/qcom-caf/common/libqti-perfd-client',
     'hardware/qcom-caf/sm8250',
     'hardware/qcom-caf/wlan',
     'hardware/xiaomi',
