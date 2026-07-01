@@ -201,6 +201,9 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     IFAAService
 
+# ION
+$(call soong_config_set_bool,libion,legacy_impl,true)
+
 # Input
 PRODUCT_PACKAGES += \
     kona-mtp-snd-card_Button_Jack.kl \
