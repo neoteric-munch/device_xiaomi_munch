@@ -94,7 +94,12 @@ lib_fixups: lib_fixups_user_type = {
     (
         'libC2D2',
         'libOpenCL',
+        'libdisplayskuutils',
+        'libqrtr',
         'libqti-perfd-client',
+        'libsdm-color',
+        'libsdm-disp-vndapis',
+        'libtinyxml2_1',
     ): lib_fixup_remove,
 }
 
@@ -104,7 +109,6 @@ namespace_imports = [
     'vendor/qcom/opensource/commonsys-intf/display',
     'vendor/qcom/opensource/commonsys/display',
     'vendor/qcom/opensource/dataservices',
-    'vendor/qcom/opensource/display',
 ]
 
 module = ExtractUtilsModule(

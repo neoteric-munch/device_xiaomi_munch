@@ -501,26 +501,14 @@ vendor/bin/hw/vendor.qti.hardware.capabilityconfigstore@1.0-service
 vendor/etc/init/vendor.qti.hardware.capabilityconfigstore@1.0-service.rc
 vendor/lib64/hw/vendor.qti.hardware.capabilityconfigstore@1.0-impl.so
 
-# Display (HDR)
-vendor/lib64/libhdr_tm.so
-
 # Display (SDM)
-vendor/lib64/libdisplayqos.so
-vendor/lib64/libdisplayskuutils.so
-vendor/lib64/libgame_enhance.so
-vendor/lib64/libqseed3.so
-vendor/lib64/libsdm-color.so
-vendor/lib64/libsdm-colormgr-algo.so
-vendor/lib64/libsdm-diag.so
-vendor/lib64/libsdm-disp-vndapis.so
-vendor/lib64/libsdmextension.so
-vendor/lib64/libtinyxml2_1.so
+vendor/lib64/libgame_enhance.so;DISABLE_CHECKELF
 
 # Display calibration
 vendor/etc/qdcm_calib_data_xiaomi_38_08_0a_cmd_mode_dsc_dsi_panel.xml
 
 # Display postprocessing
-vendor/bin/hw/vendor.display.color@1.0-service
+vendor/bin/hw/vendor.display.color@1.0-service;DISABLE_CHECKELF
 vendor/etc/init/vendor.display.color@1.0-service.rc
 vendor/lib64/libdisp-aba.so
 vendor/lib64/vendor.display.color@1.0.so
@@ -797,7 +785,7 @@ vendor/etc/media_profiles_kona.xml:vendor/etc/media_profiles_V1_0.xml
 
 # Mink-Lowi Interface daemon
 vendor/bin/mlid
-vendor/lib64/libminksocket.so
+vendor/lib64/libminksocket.so;DISABLE_CHECKELF
 
 # Mlipay
 vendor/bin/mlipayd@1.1
@@ -876,14 +864,14 @@ vendor/bin/mdm_helper
 vendor/bin/netmgrd
 vendor/bin/pd-mapper
 vendor/bin/port-bridge
-vendor/bin/qrtr-cfg
-vendor/bin/qrtr-lookup
-vendor/bin/qrtr-ns
+vendor/bin/qrtr-cfg;DISABLE_CHECKELF
+vendor/bin/qrtr-lookup;DISABLE_CHECKELF
+vendor/bin/qrtr-ns;DISABLE_CHECKELF
 vendor/bin/qti
 vendor/bin/rmt_storage
 vendor/bin/shsusrd
 vendor/bin/ssgtzd
-vendor/bin/tftp_server
+vendor/bin/tftp_server;DISABLE_CHECKELF
 vendor/etc/data/dsi_config.xml
 vendor/etc/data/netmgr_config.xml
 vendor/etc/init/dataadpl.rc
@@ -916,7 +904,6 @@ vendor/lib64/libpdnotifier.so
 vendor/lib64/libqcbor.so
 vendor/lib64/libqcrilFramework.so
 vendor/lib64/libqcrildatactl.so
-vendor/lib64/libqrtr.so
 vendor/lib64/libqsocket.so
 vendor/lib64/libril-qc-hal-qmi.so
 vendor/lib64/libril-qc-logger.so
