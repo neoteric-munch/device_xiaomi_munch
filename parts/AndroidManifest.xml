@@ -85,6 +85,12 @@
                 android:resource="@string/thermal_summary" />
         </activity>
 
+        <activity
+            android:name=".thermal.TouchSettingsActivity"
+            android:exported="false"
+            android:label="@string/touch_control_title"
+            android:theme="@style/Theme.SubSettingsBase" />
+
         <!-- Refresh rate -->
         <activity
             android:name=".refreshrate.RefreshActivity"
