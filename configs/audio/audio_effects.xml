@@ -115,7 +115,10 @@
             <!-- Disable volume listener
             <apply effect="music_helper"/>
             -->
+            <!-- Enabling a per-session effect makes AudioFlinger suspend every effect in
+                 the output mix session, which is where the Dolby DAP lives
             <apply effect="dlb_music_listener"/>
+            -->
         </stream>
         <stream type="ring">
             <!-- Disable volume listener
