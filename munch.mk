@@ -11,6 +11,8 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 
 TARGET_KERNEL_VERSION := 4.19
 
+BOARD_DISPLAY_HAL := hardware/qcom-caf/sm8250/display
+
 # Inherit some common Neoteric-OS stuff.
 $(call inherit-product, vendor/neoteric/target/product/neoteric-target.mk)
 
