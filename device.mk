@@ -326,8 +326,7 @@ PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
     hardware/xiaomi \
-    vendor/qcom/opensource/thermal-hal \
-    vendor/qcom/opensource/usb/etc
+    vendor/qcom/opensource/thermal-hal
 
 # Thermal
 PRODUCT_PACKAGES += \
