@@ -1,0 +1,3 @@
+# Allow XiaomiParts to read the counters shown by the performance overlay
+r_dir_file(devicesettings_app, vendor_sysfs_graphics)
+r_dir_file(devicesettings_app, vendor_sysfs_kgsl)
