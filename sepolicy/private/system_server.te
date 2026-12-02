@@ -1,0 +1,2 @@
+# system_server polls ISnapdragonServices on every app start; the service does not exist here
+dontaudit system_server default_android_service:service_manager find;
