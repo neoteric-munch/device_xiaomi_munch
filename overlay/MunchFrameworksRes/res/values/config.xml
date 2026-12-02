@@ -701,4 +701,9 @@
 
     <!-- If true, the display will be shifted around in ambient mode. -->
     <bool name="config_enableBurnInProtection">true</bool>
+
+    <!-- This device has no satellite (NTN) service. The QTI default points at an app that is
+         not shipped here, which makes the telephony framework retry binding to it. -->
+    <string name="config_satellite_service_package" translatable="false"></string>
+    <string name="config_satellite_gateway_service_package" translatable="false"></string>
 </resources>
